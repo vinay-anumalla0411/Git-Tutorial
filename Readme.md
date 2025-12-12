@@ -1,2 +1,2 @@
-Hi there , this is read me so read me
-fixing the bug
+# Git-Tutorial
+This is for learning git
